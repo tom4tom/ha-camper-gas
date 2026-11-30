@@ -1,0 +1,5 @@
+Camper Gas (Mopeka)
+
+Die Dateien in custom_components/camper_gas/ beruhen auf der Integration "mopeka" aus Home Assistant Core
+(Version 2026.11.3, Apache License 2.0, https://github.com/home-assistant/core) und wurden verändert.
+Die Dekodierung der Funkpakete übernimmt die Bibliothek mopeka-iot-ble (MIT License).

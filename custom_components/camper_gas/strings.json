@@ -1,0 +1,76 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Device is already configured",
+      "no_devices_found": "No Mopeka sensor found",
+      "not_supported": "Device not supported"
+    },
+    "flow_title": "{name}",
+    "step": {
+      "bluetooth_confirm": {
+        "data": {
+          "medium_type": "Medium type",
+          "content_kg": "Gas content when full (kg)",
+          "full_height_mm": "Fill height of the full bottle (mm)"
+        },
+        "description": "Set up {name}? The fill height depends on the bottle. 340 mm is an estimate for an 11 kg steel bottle; check it with a full bottle."
+      },
+      "user": {
+        "data": {
+          "address": "Device",
+          "medium_type": "Medium type",
+          "content_kg": "Gas content when full (kg)",
+          "full_height_mm": "Fill height of the full bottle (mm)"
+        },
+        "description": "The fill height depends on the bottle. 340 mm is an estimate for an 11 kg steel bottle; check it with a full bottle."
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Camper Gas",
+        "data": {
+          "medium_type": "Medium type",
+          "content_kg": "Gas content when full (kg)",
+          "full_height_mm": "Fill height of the full bottle (mm)"
+        },
+        "description": "The fill height depends on the bottle. 340 mm is an estimate for an 11 kg steel bottle; check it with a full bottle."
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "fill_level": {
+        "name": "Fill level"
+      },
+      "content": {
+        "name": "Content"
+      },
+      "tank_level": {
+        "name": "Fill height"
+      },
+      "reading_quality": {
+        "name": "Reading quality"
+      },
+      "temperature": {
+        "name": "Temperature"
+      },
+      "battery": {
+        "name": "Battery"
+      },
+      "battery_voltage": {
+        "name": "Battery voltage"
+      },
+      "signal_strength": {
+        "name": "Signal strength"
+      },
+      "accelerometer_x": {
+        "name": "Position X"
+      },
+      "accelerometer_y": {
+        "name": "Position Y"
+      }
+    }
+  }
+}

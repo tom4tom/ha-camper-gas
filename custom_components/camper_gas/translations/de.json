@@ -1,0 +1,76 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Gerät ist bereits eingerichtet",
+      "no_devices_found": "Kein Mopeka-Sensor gefunden",
+      "not_supported": "Gerät nicht unterstützt"
+    },
+    "flow_title": "{name}",
+    "step": {
+      "bluetooth_confirm": {
+        "data": {
+          "medium_type": "Medium",
+          "content_kg": "Füllgewicht (kg)",
+          "full_height_mm": "Füllhöhe der vollen Flasche (mm)"
+        },
+        "description": "{name} einrichten? Die Füllhöhe ist je nach Flasche verschieden. 340 mm ist eine Schätzung für die 11-kg-Stahlflasche, am besten an einer vollen Flasche nachmessen."
+      },
+      "user": {
+        "data": {
+          "address": "Gerät",
+          "medium_type": "Medium",
+          "content_kg": "Füllgewicht (kg)",
+          "full_height_mm": "Füllhöhe der vollen Flasche (mm)"
+        },
+        "description": "Die Füllhöhe ist je nach Flasche verschieden. 340 mm ist eine Schätzung für die 11-kg-Stahlflasche, am besten an einer vollen Flasche nachmessen."
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Camper Gas",
+        "data": {
+          "medium_type": "Medium",
+          "content_kg": "Füllgewicht (kg)",
+          "full_height_mm": "Füllhöhe der vollen Flasche (mm)"
+        },
+        "description": "Die Füllhöhe ist je nach Flasche verschieden. 340 mm ist eine Schätzung für die 11-kg-Stahlflasche, am besten an einer vollen Flasche nachmessen."
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "fill_level": {
+        "name": "Füllstand"
+      },
+      "content": {
+        "name": "Inhalt"
+      },
+      "tank_level": {
+        "name": "Füllhöhe"
+      },
+      "reading_quality": {
+        "name": "Messqualität"
+      },
+      "temperature": {
+        "name": "Temperatur"
+      },
+      "battery": {
+        "name": "Batterie"
+      },
+      "battery_voltage": {
+        "name": "Batteriespannung"
+      },
+      "signal_strength": {
+        "name": "Signalstärke"
+      },
+      "accelerometer_x": {
+        "name": "Position X"
+      },
+      "accelerometer_y": {
+        "name": "Position Y"
+      }
+    }
+  }
+}
